@@ -1,0 +1,22 @@
+[Unit]
+Description=NSP Kerberos pilot
+After=network.target
+RequiresMountsFor=/dados/nsp-sso
+
+[Service]
+Type=simple
+User=nsp-sso
+Group=nsp-sso
+RuntimeDirectory=nsp-sso
+RuntimeDirectoryMode=0750
+LogsDirectory=nsp-sso
+LogsDirectoryMode=0750
+Environment=KRB5_KTNAME=FILE:/etc/nsp-sso/http.keytab
+ExecStart=/usr/sbin/apache2 -f /etc/nsp-sso/nsp-sso.conf -DFOREGROUND
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,30 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-chrome-administrativo]
+@="URL:nsp-mv-chrome-administrativo"
+"URL Protocol"=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-chrome-administrativo\shell\open\command]
+@="\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\" \"https://clinical.example.test/mv\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-chrome-prontuario]
+@="URL:nsp-mv-chrome-prontuario"
+"URL Protocol"=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-chrome-prontuario\shell\open\command]
+@="\"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\" \"https://clinical.example.test/mvpep\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-cent-administrativo]
+@="URL:nsp-mv-cent-administrativo"
+"URL Protocol"=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-cent-administrativo\shell\open\command]
+@="\"C:\\Program Files (x86)\\MV INFORMATICA NORDESTE LTDA\\CentBrowser\\CentBrowser.exe\" \"https://clinical.example.test/mv\""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-cent-prontuario]
+@="URL:nsp-mv-cent-prontuario"
+"URL Protocol"=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\nsp-mv-cent-prontuario\shell\open\command]
+@="\"C:\\Program Files (x86)\\MV INFORMATICA NORDESTE LTDA\\CentBrowser\\CentBrowser.exe\" \"https://clinical.example.test/mvpep\""
+

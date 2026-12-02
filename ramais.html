@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR" class="ramais-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSP · Ramais</title>
+  <link rel="icon" type="image/png" href="brand-symbol.svg?v=central-1">
+  <link rel="stylesheet" href="portal.css?v=chave-ti-direta-4">
+  <script src="tema.js?v=chave-ti-direta-4" defer></script>
+  <script src="ramais.js?v=ramais-titulos-3" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="home.html" aria-label="Página inicial do Portal de Sistemas">
+        <img class="brand brand-light" src="brand.svg" width="342" height="66" alt="Hospital Exemplo">
+        <img class="brand brand-dark" src="brand-dark.svg" width="718" height="140" alt="Hospital Exemplo">
+      </a>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Ativar modo escuro" hidden>
+        <span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span></span>
+        <span class="theme-label">Claro</span>
+      </button>
+    </div>
+  </header>
+  <main class="container extensions">
+    <div class="extensions-header">
+      <div>
+        <a class="back-link" href="home.html"><span aria-hidden="true">←</span>Voltar ao Portal de Sistemas</a>
+        <h1>Ramais de demonstração</h1><p>Contatos fictícios. Não utilizar em emergências reais.</p>
+      </div>
+      <div class="extensions-header-search">
+          <h2 id="contact-search-title">Consultar ramais</h2>
+          <div class="extension-search" hidden>
+            <label for="extension-search">Buscar por nome, setor ou número</label>
+            <input type="search" id="extension-search" placeholder="Ex.: Contato ou 1001" autocomplete="off">
+          </div>
+      </div>
+    </div>
+    <div class="extensions-layout">
+      <nav class="extensions-navigation" aria-label="Seções de Ramais">
+        <span class="section-marker" aria-hidden="true" hidden></span>
+        <a href="#urgent-title" aria-current="location">Emergência</a>
+        <a href="#directory-title">Ramais</a>
+        <a href="#phones-title">Telefones</a>
+        <a href="#radios-title">Rádios</a>
+      </nav>
+      <div class="extensions-content">
+          <p id="extension-empty" class="empty" hidden>Nenhum contato encontrado. Tente outro nome ou número.</p>
+        <section aria-labelledby="urgent-title">
+          <h2 id="urgent-title">Atalhos de Emergência</h2>
+          <dl class="urgent-grid">
+            <div class="urgent-contact urgent-contact-trr"><dt>Atalho de emergência demonstrativo</dt><dd>100</dd></div>
+            <div class="urgent-contact urgent-contact-emergency"><dt>Atalho de emergência demonstrativo</dt><dd>100</dd></div>
+          </dl>
+        </section>
+        <section class="internal-extensions" aria-labelledby="directory-title">
+          <h2 id="directory-title" class="sr-only">Ramais</h2>
+          <div class="extension-list" data-contact-kind="ramal">
+            <section class="extension-group" aria-labelledby="ramal-setor-1" style="--extension-accent: #345bf4">
+              <h3 id="ramal-setor-1">Administração</h3>
+              <table aria-labelledby="ramal-setor-1">
+                <thead class="sr-only"><tr><th scope="col">Nome</th><th scope="col">Ramal</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 001</th><td class="contact-number">(00) 00000-0000</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="telefone-grupo-2" style="--extension-accent: #1bded0">
+              <h3 id="telefone-grupo-2">Clínicas</h3>
+              <table aria-labelledby="telefone-grupo-2">
+                <thead class="sr-only"><tr><th scope="col">Contato</th><th scope="col">Telefone</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 002</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 003</th><td class="contact-number">(00) 00000-0000</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="telefone-grupo-3" style="--extension-accent: #48bdff">
+              <h3 id="telefone-grupo-3">Hospitais</h3>
+              <table aria-labelledby="telefone-grupo-3">
+                <thead class="sr-only"><tr><th scope="col">Contato</th><th scope="col">Telefone</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 004</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 005</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 006</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 007</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 008</th><td class="contact-number">(00) 00000-0000</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="telefone-grupo-4" style="--extension-accent: #fed176">
+              <h3 id="telefone-grupo-4">Secretarias</h3>
+              <table aria-labelledby="telefone-grupo-4">
+                <thead class="sr-only"><tr><th scope="col">Contato</th><th scope="col">Telefone</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 009</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 010</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 011</th><td class="contact-number">(00) 00000-0000</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="telefone-grupo-5" style="--extension-accent: #ff7a5b">
+              <h3 id="telefone-grupo-5">Sobreavisos</h3>
+              <table aria-labelledby="telefone-grupo-5">
+                <thead class="sr-only"><tr><th scope="col">Contato</th><th scope="col">Telefone</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 012</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 013</th><td class="contact-number">(00) 00000-0000</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="telefone-grupo-6" style="--extension-accent: #5a5ac9">
+              <h3 id="telefone-grupo-6">Extras</h3>
+              <table aria-labelledby="telefone-grupo-6">
+                <thead class="sr-only"><tr><th scope="col">Contato</th><th scope="col">Telefone</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 014</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 015</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 016</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 017</th><td class="contact-number">(00) 00000-0000</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 018</th><td class="contact-number">2018</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 019</th><td class="contact-number">2019</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 020</th><td class="contact-number">2020</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 021</th><td class="contact-number">2021</td></tr>
+                </tbody>
+              </table>
+            </section>
+          </div>
+        </section>
+        <section class="extension-section" aria-labelledby="radios-title">
+          <h2 id="radios-title">Canais de Rádio Comunicadores Internos</h2>
+          <div class="extension-list" data-contact-kind="radio">
+            <section class="extension-group" aria-labelledby="radio-canais-1" style="--extension-accent: #0a546d">
+              <h3 id="radio-canais-1">Canais 1 a 8</h3>
+              <table aria-labelledby="radio-canais-1">
+                <thead><tr><th scope="col"><span class="sr-only">Setor</span></th><th scope="col">Canal</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 022</th><td class="contact-number">2022</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 023</th><td class="contact-number">2023</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 024</th><td class="contact-number">2024</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 025</th><td class="contact-number">2025</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 026</th><td class="contact-number">2026</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 027</th><td class="contact-number">2027</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 028</th><td class="contact-number">2028</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 029</th><td class="contact-number">2029</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="extension-group" aria-labelledby="radio-canais-2" style="--extension-accent: #0e927b">
+              <h3 id="radio-canais-2">Canais 9 a 16</h3>
+              <table aria-labelledby="radio-canais-2">
+                <thead><tr><th scope="col"><span class="sr-only">Setor</span></th><th scope="col">Canal</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Contato demonstrativo 030</th><td class="contact-number">2030</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 031</th><td class="contact-number">2031</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 032</th><td class="contact-number">2032</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 033</th><td class="contact-number">2033</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 034</th><td class="contact-number">2034</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 035</th><td class="contact-number">2035</td></tr>
+                  <tr><th scope="row">Contato demonstrativo 036</th><td class="contact-number">2036</td></tr>
+                </tbody>
+              </table>
+            </section>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Hospital Exemplo</span>
+      <span>Tecnologia da Informação</span>
+    </div>
+  </footer>
+</body>
+</html>

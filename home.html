@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR" class="portal-home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSP · Portal de Sistemas</title>
+  <link rel="icon" type="image/png" href="brand-symbol.svg?v=central-1">
+  <link rel="stylesheet" href="portal.css?v=chave-ti-direta-4">
+  <script src="tema.js?v=chave-ti-direta-4" defer></script>
+  <script src="indice-ramais.js" defer></script>
+  <script src="portal.js?v=firewalls-http-1" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="home.html" aria-label="Página inicial do Portal de Sistemas">
+        <img class="brand brand-light" src="brand.svg" width="342" height="66" alt="Hospital Exemplo">
+        <img class="brand brand-dark" src="brand-dark.svg" width="718" height="140" alt="Hospital Exemplo">
+      </a>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Ativar modo escuro" hidden>
+        <span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span></span>
+        <span class="theme-label">Claro</span>
+      </button>
+    </div>
+  </header>
+  <main class="container">
+    <div class="intro">
+      <h1>Portal de Sistemas</h1>
+      <p>Acesse os sistemas e serviços do hospital.</p>
+      <div class="search" role="search" hidden>
+        <label class="sr-only" for="system-search">Buscar sistema ou ramal</label>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input type="search" id="system-search" placeholder="Buscar sistema, serviço ou ramal" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="directory">
+      <div class="toolbar" hidden>
+        <div class="filters" role="group" aria-label="Filtrar por categoria">
+          <button type="button" data-filter="mv" aria-pressed="true">MV</button>
+          <button type="button" data-filter="nsp" aria-pressed="false">NSP</button>
+          <button type="button" data-filter="sector" aria-pressed="false" hidden>Atalhos do setor</button>
+        </div>
+        <p class="count sr-only" role="status" aria-atomic="true"></p>
+        <a class="directory-shortcut" href="ramais.html">
+          <img src="nsp-icons/telefone-atalho.png" width="128" height="128" alt="">
+          <span>Ramais do NSP</span>
+          <span class="shortcut-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <section class="extension-results" aria-labelledby="extension-results-title" hidden>
+        <h2 id="extension-results-title">Ramais encontrados</h2>
+        <ul class="extension-preview"></ul>
+        <a class="extension-results-link" href="ramais.html">Ver na lista de ramais</a>
+      </section>
+      <section class="system-group" id="mv" aria-labelledby="mv-title">
+        <h2 id="mv-title">Sistemas MV</h2>
+        <div class="card-grid">
+          <a class="card card-branded card-mv" href="http://clinical.example.test/mv" target="_blank" data-mv-system="administrativo" aria-haspopup="dialog" rel="noopener">
+            <img class="card-mark" src="simbolo-mv.png" width="1536" height="1024" alt="">
+            <span class="card-copy">
+              <strong>Administrativo</strong>
+              <span class="description">Gestão hospitalar no MV</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card card-branded card-gold" href="http://clinical.example.test/Painel_PRD" target="_blank" rel="noopener">
+            <img class="card-mark" src="simbolo-power-bi.png" width="300" height="300" alt="">
+            <span class="card-copy">
+              <strong>Indicadores</strong>
+              <span class="description">Painel de indicadores do MV</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card card-branded card-blue" href="http://clinical.example.test/mvportaria" target="_blank" rel="noopener">
+            <img class="card-mark" src="simbolo-portaria-chapeu.png" width="1254" height="1254" alt="">
+            <span class="card-copy">
+              <strong>Portaria</strong>
+              <span class="description">Controle de acesso pela portaria</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card card-branded card-mv" href="http://clinical.example.test/mvpep" target="_blank" data-mv-system="prontuario" aria-haspopup="dialog" rel="noopener">
+            <img class="card-mark" src="simbolo-mv.png" width="1536" height="1024" alt="">
+            <span class="card-copy">
+              <strong>Prontuário</strong>
+              <span class="description">Prontuário eletrônico do paciente</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card card-branded card-gold" href="http://clinical.example.test/mvsacr" target="_blank" rel="noopener">
+            <img class="card-mark card-mark-sacr" src="simbolo-sacr.png" width="1254" height="1254" alt="">
+            <span class="card-copy">
+              <strong>SACR</strong>
+              <span class="description">Acolhimento e classificação de risco</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card card-branded card-blue" href="http://clinical.example.test/mvtotemsenha" target="_blank" rel="noopener">
+            <img class="card-mark" src="simbolo-totem.png" width="1122" height="1402" alt="">
+            <span class="card-copy">
+              <strong>Totem Senha</strong>
+              <span class="description">Emissão de senhas de atendimento</span>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+      <section class="system-group" id="nsp" aria-labelledby="nsp-title">
+        <h2 id="nsp-title">Sistemas NSP</h2>
+        <div class="card-grid">
+          <a class="card" href="https://service-4f5512.example.test/login/" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Agendamento de Almoços</strong>
+              <span class="description">Reserva de almoço no hospital</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/almocos.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="http://booking.example.test:8082/" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Agendamento de Equipamento</strong>
+              <span class="description">Reserva de equipamentos do hospital</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/agendamento-equipamento.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="https://documents.example.test/spreadsheets/d/EXAMPLE_DOCUMENT/edit?usp=drive_link" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Cronograma de Engenharia Clínica</strong>
+              <span class="description">Consulta ao cronograma da equipe</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/cronograma.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="nsp-meurh:open" data-firefox-url="https://hr.example.test/FrameHTML/Web/App/RH/PortalMeuRH/#/login">
+            <span class="card-copy">
+              <strong>Departamento Pessoal</strong>
+              <span class="description">Portal do colaborador no TOTVS</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/pessoal.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="https://service-98c299.example.test/login/" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Elogios</strong>
+              <span class="description">Formulário de elogios</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/elogios.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="https://service-95237d.example.test/login/" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Engenharia Clínica · Ilhatec</strong>
+              <span class="description">Acesso à plataforma Arkmeds</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/engenharia.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="http://198.51.100.98/glpi" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>GLPI</strong>
+              <span class="description">Abertura e acompanhamento de chamados</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/glpi.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="nsp-interact:open" data-firefox-url="https://198.51.100.231:8443/sa">
+            <span class="card-copy">
+              <strong>Interact</strong>
+              <span class="description">Gestão de processos e documentos</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/interact.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="https://learning.example.test/" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Medportal</strong>
+              <span class="description">Acesso ao portal Medportal</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/medportal.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="ramais.html" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Ramais</strong>
+              <span class="description">Lista de ramais internos</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/ramais.png" width="128" height="128" alt="">
+          </a>
+          <a class="card" href="http://service-0c21e3.example.test/example.org" target="_blank" rel="noopener">
+            <span class="card-copy">
+              <strong>Webmail</strong>
+              <span class="description">E-mail institucional</span>
+            </span>
+            <img class="nsp-mark" src="nsp-icons/webmail.png" width="128" height="128" alt="">
+          </a>
+        </div>
+      </section>
+      <section class="system-group" id="sector" aria-labelledby="sector-title" hidden>
+        <h2 id="sector-title">Atalhos do setor</h2>
+        <div class="card-grid"></div>
+      </section>
+      <p class="empty" hidden>Nenhum sistema ou ramal encontrado. Tente outro termo ou selecione outra aba.</p>
+    </div>
+  </main>
+  <dialog class="mv-browser-dialog card-mv" aria-labelledby="mv-browser-title" aria-describedby="mv-browser-question">
+    <button type="button" class="mv-browser-close" aria-label="Fechar">×</button>
+    <div class="mv-browser-heading">
+      <img class="card-mark" src="simbolo-mv.png" width="65" height="44" alt="">
+      <h2 id="mv-browser-title" tabindex="-1"></h2>
+    </div>
+    <p id="mv-browser-question">Com qual navegador você quer abrir o sistema?</p>
+    <div class="mv-browser-options">
+      <a class="mv-browser-chrome" data-mv-browser="chrome">Google Chrome</a>
+      <a class="mv-browser-cent" data-mv-browser="cent">Cent Browser</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Hospital Exemplo</span>
+      <span>Tecnologia da Informação</span>
+    </div>
+  </footer>
+</body>
+</html>
