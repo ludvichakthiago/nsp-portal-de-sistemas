@@ -4,7 +4,7 @@
 
 ![Página inicial do portal com busca de ramais e atalhos para sistemas hospitalares](docs/preview.png)
 
-*Página inicial do portal com sistemas e dados de demonstração.*
+*Prévia ilustrativa do visual atualizado, gerada com IA e dados de demonstração.*
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
